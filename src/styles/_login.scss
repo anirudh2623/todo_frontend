@@ -1,0 +1,20 @@
+
+
+@use "features";
+
+.login > section {
+  @include features.container(900px, unset, 2rem);
+  min-height: 80%;
+  background-color: features.$color2;
+
+  > form {
+    @include features.flexBox(column, center, flex-start, 2rem);
+    @include features.inputs;
+    font: 500 sans-serif ;
+
+    button {
+      @include features.styledText(0.9rem);
+      @include features.myButton(18.75rem, 1rem);
+    }
+  }
+}

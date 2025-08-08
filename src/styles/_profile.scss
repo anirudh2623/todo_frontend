@@ -1,0 +1,29 @@
+
+@use "features" as *;
+
+
+
+.profile {
+  @include container(300px, 50vh, 4rem 2rem);
+  background-color: $color2;
+  border-radius: 1rem;
+  box-shadow: $shadow;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 2rem;
+
+  h1 {
+    @include styledText(2rem, 600, capitalize, $color3, 1px);
+    margin-bottom: 1rem;
+  }
+
+  p {
+    @include styledText(1.1rem, 400, none, $color3, 0.5px);
+    margin-top: 0.5rem;
+  }
+}

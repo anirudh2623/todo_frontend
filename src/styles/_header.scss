@@ -1,0 +1,33 @@
+@use "features" as *;
+
+.header {
+  background-color: $color3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3rem;
+  width: 100%;
+  font-family: "Urbanist", sans-serif;
+
+  > div {
+    h2 {
+      text-transform: capitalize; // Looks more refined than full uppercase
+      color: $color2;
+      font-weight: 600; // Slightly bolder for visibility
+      letter-spacing: 1px; // Adds subtle spacing for a modern look
+      font-family: $text1; // Keep this as per your original preference
+    }
+  }
+
+  > article {
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+   > a {
+    @include styledText(1rem, 500, none, $color2, 0px);
+    font-family: "Urbanist", sans-serif;
+    @include myButton;
+    }
+  }
+}
